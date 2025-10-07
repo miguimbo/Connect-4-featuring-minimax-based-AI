@@ -1,0 +1,9 @@
+# Build artefacts
+/bin/
+/obj/
+*.o
+*.exe
+
+# Code::Blocks intermediate metadata 
+*.depend
+*.layout
